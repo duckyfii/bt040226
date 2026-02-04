@@ -1,2 +1,1 @@
-# bt040226
-BÀI TẬP
+Xin Chao
